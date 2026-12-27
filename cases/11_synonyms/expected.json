@@ -15,15 +15,13 @@
       "evidence": [
         "Raised $45,000 through grant applications"
       ],
-      "reason": "Raised $45,000 through grant applications."
+      "reason": "Raised $45,000 for a fictional nonprofit."
     },
     {
       "posting_quote": "Proficiency with Microsoft Excel",
-      "status": "supported",
-      "evidence": [
-        "Mapped donation routes with spreadsheet pivot tables"
-      ],
-      "reason": "They have experience with spreadsheet pivot tables."
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Excel is not directly listed anywhere on the resume."
     },
     {
       "posting_quote": "Experience managing volunteers",
@@ -31,13 +29,13 @@
       "evidence": [
         "Recruited and scheduled 60 volunteers"
       ],
-      "reason": "Recruited and scheduled 60 volunteers."
+      "reason": "Managed 60 volunteers."
     },
     {
       "posting_quote": "Social media management",
       "status": "not_shown",
       "evidence": [],
-      "reason": "No experience with social media listed."
+      "reason": "No experience with social media is listed on the resume."
     }
   ]
 }

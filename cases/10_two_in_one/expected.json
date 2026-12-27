@@ -2,10 +2,18 @@
   "split": "held_out",
   "requirements": [
     {
-      "posting_quote": "Strong Python skills and experience with Spark",
+      "posting_quote": "Strong Python skills",
+      "status": "supported",
+      "evidence": [
+        "Built daily data pipelines with Python and Airflow"
+      ],
+      "reason": "3 years of experience building daily data pipelines with Python."
+    },
+    {
+      "posting_quote": "experience with Spark",
       "status": "not_shown",
       "evidence": [],
-      "reason": "Experience with Python, but no experience with Spark listed."
+      "reason": "Spark is not listed anywhere on the resume."
     },
     {
       "posting_quote": "Experience with Airflow or a similar scheduler",
@@ -13,13 +21,21 @@
       "evidence": [
         "Built daily data pipelines with Python and Airflow"
       ],
-      "reason": "Used Airflow to build daily data pipelines."
+      "reason": "Built daily data pipelines with Python and Airflow."
     },
     {
-      "posting_quote": "Clear technical writing and public speaking experience",
+      "posting_quote": "Clear technical writing",
+      "status": "supported",
+      "evidence": [
+        "Wrote the on-call guide for the data team"
+      ],
+      "reason": "Wrote the on-call guideline for the data team"
+    },
+    {
+      "posting_quote": "public speaking experience",
       "status": "not_shown",
       "evidence": [],
-      "reason": "Technical writing experience is listed, but no public speaking experience."
+      "reason": "No public speaking experience listed."
     }
   ]
 }
