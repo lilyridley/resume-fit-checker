@@ -1,0 +1,7 @@
+Skyler Placeholder (made-up person)
+
+Experience
+Data Engineer, Tidewater Energy (fictional), 2023-2026
+- Built daily data pipelines with Python and Airflow
+- Reviewed teammates' pull requests on GitHub
+- Wrote the on-call guide for the data team

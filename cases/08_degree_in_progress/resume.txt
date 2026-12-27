@@ -1,0 +1,9 @@
+Quinn Sample (made-up person)
+
+Education
+B.S. Computer Science, Sample Tech, expected May 2027
+
+Experience
+Research Assistant, Sample Tech, 2025-2026
+- Analyzed survey responses in R
+- Co-wrote a conference poster on sleep habits

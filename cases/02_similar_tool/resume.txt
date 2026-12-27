@@ -1,0 +1,10 @@
+Avery Sample (made-up person)
+
+Experience
+Reporting Analyst, Bluefinch Retail (fictional), 2023-2026
+- Built Power BI dashboards for 12 store managers
+- Cleaned sales data in Excel and Python
+- Stored team files in Google Drive
+
+Education
+B.S. Business, Example College, 2023

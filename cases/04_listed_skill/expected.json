@@ -1,0 +1,41 @@
+{
+  "split": "dev",
+  "requirements": [
+    {
+      "posting_quote": "Knowledge of Docker",
+      "status": "supported",
+      "evidence": [
+        "Python, Docker, Kubernetes, Spanish",
+        "Packaged a Python web service in Docker"
+      ],
+      "reason": "The resume lists Docker and gives an example of using it."
+    },
+    {
+      "posting_quote": "Hands-on experience running Kubernetes in production",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Rule 2: a skills list does not show hands-on production experience."
+    },
+    {
+      "posting_quote": "Python programming",
+      "status": "supported",
+      "evidence": [
+        "Python, Docker, Kubernetes, Spanish",
+        "Packaged a Python web service in Docker"
+      ],
+      "reason": "The resume lists Python and describes work on a Python service."
+    },
+    {
+      "posting_quote": "Conversational Spanish",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "The resume lists Spanish but does not state a conversational level."
+    },
+    {
+      "posting_quote": "Experience writing technical documentation",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "The resume never mentions writing documentation."
+    }
+  ]
+}

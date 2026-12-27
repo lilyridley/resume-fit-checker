@@ -1,0 +1,8 @@
+Platform Associate, Example Cloud Tools (made-up posting)
+
+Requirements
+- Knowledge of Docker
+- Hands-on experience running Kubernetes in production
+- Python programming
+- Conversational Spanish
+- Experience writing technical documentation

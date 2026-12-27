@@ -1,0 +1,10 @@
+Morgan Placeholder (made-up person)
+
+Education
+B.A. Mathematics, Sample State University, 2026
+- Machine Learning course: trained a random forest to predict bike rentals
+- Databases course: designed a five-table SQL schema
+
+Experience
+Library Assistant, Sample State University, 2024-2026
+- Answered 30 student questions per shift

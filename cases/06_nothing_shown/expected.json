@@ -1,0 +1,29 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Experience with penetration testing",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Penetration testing is not listed anywhere in the resume."
+    },
+    {
+      "posting_quote": "Knowledge of network protocols",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Network protocols are not listed anywhere in the resume."
+    },
+    {
+      "posting_quote": "Bachelor's degree in computer science",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "They have a culinary certification, not a degree in computer science."
+    },
+    {
+      "posting_quote": "Experience responding to security incidents",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Responding to security incidents is not listed on the resume."
+    }
+  ]
+}

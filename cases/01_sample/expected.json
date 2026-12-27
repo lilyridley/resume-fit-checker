@@ -1,0 +1,41 @@
+{
+  "split": "dev",
+  "requirements": [
+    {
+      "posting_quote": "Experience with Python",
+      "status": "supported",
+      "evidence": [
+        "Built weekly delivery reports in Python and pandas"
+      ],
+      "reason": "The resume gives an example of using Python at work."
+    },
+    {
+      "posting_quote": "SQL queries",
+      "status": "supported",
+      "evidence": [
+        "Wrote SQL queries to find late shipments"
+      ],
+      "reason": "The resume describes writing SQL queries."
+    },
+    {
+      "posting_quote": "At least 5 years of Python experience",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "The only job using Python ran from 2024 to 2026, which is less than 5 years."
+    },
+    {
+      "posting_quote": "Communicating results to non-technical audiences",
+      "status": "supported",
+      "evidence": [
+        "Presented findings to warehouse managers each month"
+      ],
+      "reason": "Warehouse managers are a non-technical audience in the ordinary sense."
+    },
+    {
+      "posting_quote": "Experience with Tableau",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "The resume never mentions Tableau."
+    }
+  ]
+}

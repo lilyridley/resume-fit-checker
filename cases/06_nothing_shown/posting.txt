@@ -1,0 +1,7 @@
+Security Engineer, Example Bank Software (made-up posting)
+
+Requirements
+- Experience with penetration testing
+- Knowledge of network protocols
+- Bachelor's degree in computer science
+- Experience responding to security incidents

@@ -1,0 +1,7 @@
+Junior Data Scientist, Example Transit (made-up posting)
+
+Requirements
+- Familiarity with machine learning
+- Professional experience deploying machine learning models
+- Working knowledge of SQL
+- Experience helping customers or users

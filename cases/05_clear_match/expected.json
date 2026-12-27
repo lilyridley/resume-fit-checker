@@ -1,0 +1,37 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Bachelor's degree",
+      "status": "supported",
+      "evidence": [
+        "B.S. Economics, Example University, 2022"
+      ],
+      "reason": "The \"Education\" section lists a B.S. in Economics."
+    },
+    {
+      "posting_quote": "Experience running A/B tests",
+      "status": "supported",
+      "evidence": [
+        "Designed and analyzed 20 A/B tests on email campaigns"
+      ],
+      "reason": "As a Marketing Analyst they gained experience with designing and analyzing A/B tests on email campaigns."
+    },
+    {
+      "posting_quote": "Experience automating reports with Python",
+      "status": "supported",
+      "evidence": [
+        "Wrote Python scripts that automated monthly reports"
+      ],
+      "reason": "They wrote Python scripts that automated monthly reports."
+    },
+    {
+      "posting_quote": "Experience training or mentoring colleagues",
+      "status": "supported",
+      "evidence": [
+        "Trained four new analysts"
+      ],
+      "reason": "Trained four new analysts."
+    }
+  ]
+}

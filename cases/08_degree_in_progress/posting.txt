@@ -1,0 +1,7 @@
+Research Associate, Example Health Lab (made-up posting)
+
+Requirements
+- Completed bachelor's degree
+- Currently pursuing or holding a degree in a technical field
+- Experience analyzing data in R
+- Peer-reviewed journal publication

@@ -1,0 +1,36 @@
+{
+  "split": "dev",
+  "requirements": [
+    {
+      "posting_quote": "Familiarity with machine learning",
+      "status": "supported",
+      "evidence": [
+        "Machine Learning course: trained a random forest to predict bike rentals"
+      ],
+      "reason": "Rule 1: relevant coursework counts because professional experience is not requested."
+    },
+    {
+      "posting_quote": "Professional experience deploying machine learning models",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Rule 1: the posting asks for professional experience, and the resume shows only coursework."
+    },
+    {
+      "posting_quote": "Working knowledge of SQL",
+      "status": "supported",
+      "evidence": [
+        "Databases course: designed a five-table SQL schema"
+      ],
+      "reason": "Rule 1: relevant coursework shows working knowledge of SQL."
+    },
+    {
+      "posting_quote": "Experience helping customers or users",
+      "status": "supported",
+      "evidence": [
+        "Library Assistant, Sample State University, 2024-2026",
+        "Answered 30 student questions per shift"
+      ],
+      "reason": "Answering students' questions at a library is helping users."
+    }
+  ]
+}

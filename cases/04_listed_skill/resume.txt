@@ -1,0 +1,9 @@
+Casey Fictional (made-up person)
+
+Skills
+Python, Docker, Kubernetes, Spanish
+
+Experience
+Software Intern, Paperlane Apps (fictional), summer 2025
+- Packaged a Python web service in Docker
+- Fixed 14 bugs reported by users

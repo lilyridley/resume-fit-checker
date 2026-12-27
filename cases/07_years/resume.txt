@@ -1,0 +1,9 @@
+Drew Example (made-up person)
+
+Experience
+Support Lead, Lantern Phones (fictional), January 2024 to December 2025
+- Led a support team of five people
+- Used SQL every week to report ticket volume
+
+Support Agent, Quill Software (fictional), January 2022 to December 2023
+- Resolved 40 customer tickets per day

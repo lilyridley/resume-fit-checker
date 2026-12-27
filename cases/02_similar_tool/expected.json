@@ -1,0 +1,33 @@
+{
+  "split": "dev",
+  "requirements": [
+    {
+      "posting_quote": "Experience building Tableau dashboards",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Rule 3: the resume shows Power BI, and the posting names only Tableau."
+    },
+    {
+      "posting_quote": "Experience building dashboards for business users",
+      "status": "supported",
+      "evidence": [
+        "Built Power BI dashboards for 12 store managers"
+      ],
+      "reason": "No tool is named, and store managers are business users."
+    },
+    {
+      "posting_quote": "Data cleaning in Python",
+      "status": "supported",
+      "evidence": [
+        "Cleaned sales data in Excel and Python"
+      ],
+      "reason": "The resume describes cleaning data in Python."
+    },
+    {
+      "posting_quote": "Experience with AWS",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "The resume never mentions AWS, and Google Drive is not AWS."
+    }
+  ]
+}

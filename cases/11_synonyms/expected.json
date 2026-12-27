@@ -1,0 +1,43 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Public speaking experience",
+      "status": "supported",
+      "evidence": [
+        "Spoke at six town meetings"
+      ],
+      "reason": "They spoke at six town meetings."
+    },
+    {
+      "posting_quote": "Fundraising experience",
+      "status": "supported",
+      "evidence": [
+        "Raised $45,000 through grant applications"
+      ],
+      "reason": "Raised $45,000 through grant applications."
+    },
+    {
+      "posting_quote": "Proficiency with Microsoft Excel",
+      "status": "supported",
+      "evidence": [
+        "Mapped donation routes with spreadsheet pivot tables"
+      ],
+      "reason": "They have experience with spreadsheet pivot tables."
+    },
+    {
+      "posting_quote": "Experience managing volunteers",
+      "status": "supported",
+      "evidence": [
+        "Recruited and scheduled 60 volunteers"
+      ],
+      "reason": "Recruited and scheduled 60 volunteers."
+    },
+    {
+      "posting_quote": "Social media management",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "No experience with social media listed."
+    }
+  ]
+}

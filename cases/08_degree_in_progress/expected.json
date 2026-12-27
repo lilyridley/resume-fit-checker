@@ -1,0 +1,33 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Completed bachelor's degree",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Line 3 says \"expected May 2027\""
+    },
+    {
+      "posting_quote": "Currently pursuing or holding a degree in a technical field",
+      "status": "supported",
+      "evidence": [
+        "B.S. Computer Science, Sample Tech, expected May 2027"
+      ],
+      "reason": "They are currently pursuing a B.S. in Computer Science."
+    },
+    {
+      "posting_quote": "Experience analyzing data in R",
+      "status": "supported",
+      "evidence": [
+        "Analyzed survey responses in R"
+      ],
+      "reason": "They analyzed survey responses in R."
+    },
+    {
+      "posting_quote": "Peer-reviewed journal publication",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Co-wrote a conference poster, but not a journal publication."
+    }
+  ]
+}

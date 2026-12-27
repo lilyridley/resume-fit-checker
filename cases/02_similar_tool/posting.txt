@@ -1,0 +1,7 @@
+BI Analyst, Example Home Goods (made-up posting)
+
+Requirements
+- Experience building Tableau dashboards
+- Experience building dashboards for business users
+- Data cleaning in Python
+- Experience with AWS

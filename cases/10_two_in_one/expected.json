@@ -1,0 +1,25 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Strong Python skills and experience with Spark",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Experience with Python, but no experience with Spark listed."
+    },
+    {
+      "posting_quote": "Experience with Airflow or a similar scheduler",
+      "status": "supported",
+      "evidence": [
+        "Built daily data pipelines with Python and Airflow"
+      ],
+      "reason": "Used Airflow to build daily data pipelines."
+    },
+    {
+      "posting_quote": "Clear technical writing and public speaking experience",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Technical writing experience is listed, but no public speaking experience."
+    }
+  ]
+}

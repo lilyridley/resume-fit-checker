@@ -1,0 +1,33 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Account reconciliation experience",
+      "status": "supported",
+      "evidence": [
+        "Reconciled 15 accounts each month in Excel"
+      ],
+      "reason": "They have reconciled 15 accounts each month."
+    },
+    {
+      "posting_quote": "Experience with Excel",
+      "status": "supported",
+      "evidence": [
+        "Reconciled 15 accounts each month in Excel"
+      ],
+      "reason": "Used Excel for reconciling accounts."
+    },
+    {
+      "posting_quote": "CPA license",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Only passed two out of the four sections."
+    },
+    {
+      "posting_quote": "Experience with NetSuite",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "NetSuite is not listed on the resume."
+    }
+  ]
+}

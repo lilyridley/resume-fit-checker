@@ -1,0 +1,6 @@
+Data Engineer, Example Weather (made-up posting)
+
+Requirements
+- Strong Python skills and experience with Spark
+- Experience with Airflow or a similar scheduler
+- Clear technical writing and public speaking experience

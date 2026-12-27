@@ -1,0 +1,32 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "3+ years of customer support experience",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "They only have 2 years of customer support experience."
+    },
+    {
+      "posting_quote": "3+ years of SQL experience",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "They only have one year of SQL experience listed."
+    },
+    {
+      "posting_quote": "At least 1 year leading a team",
+      "status": "supported",
+      "evidence": [
+        "Support Lead, Lantern Phones (fictional), January 2024 to December 2025",
+        "Led a support team of five people"
+      ],
+      "reason": "They led a support team of five people for one year."
+    },
+    {
+      "posting_quote": "5+ years of management experience",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "Only one year of management is listed."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "split": "held_out",
+  "requirements": [
+    {
+      "posting_quote": "Experience with inventory systems",
+      "status": "supported",
+      "evidence": [
+        "Counted stock in an inventory database"
+      ],
+      "reason": "They have counted stock in an inventory database."
+    },
+    {
+      "posting_quote": "Experience with statistical forecasting",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "No experience with statistical forecasting listed."
+    },
+    {
+      "posting_quote": "Knowledge of workplace safety",
+      "status": "supported",
+      "evidence": [
+        "Operated a forklift and kept a clean safety record"
+      ],
+      "reason": "They kept a clean safety record in the warehouse."
+    },
+    {
+      "posting_quote": "Fluency in German",
+      "status": "not_shown",
+      "evidence": [],
+      "reason": "German is not listed anywhere on the resume."
+    }
+  ]
+}

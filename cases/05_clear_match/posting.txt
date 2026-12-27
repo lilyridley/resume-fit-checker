@@ -1,0 +1,7 @@
+Growth Analyst, Example Meal Kits (made-up posting)
+
+Requirements
+- Bachelor's degree
+- Experience running A/B tests
+- Experience automating reports with Python
+- Experience training or mentoring colleagues
