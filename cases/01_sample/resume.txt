@@ -1,0 +1,10 @@
+Riley Example (made-up person)
+
+Experience
+Operations Analyst, Northwind Parcel (fictional), 2024-2026
+- Built weekly delivery reports in Python and pandas
+- Wrote SQL queries to find late shipments
+- Presented findings to warehouse managers each month
+
+Education
+B.A. Economics, Example State University, 2024

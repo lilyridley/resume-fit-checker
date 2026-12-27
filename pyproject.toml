@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fit-checker"
+version = "0.1.0"
+description = "Lists each job requirement with resume evidence, or 'not shown'."
+requires-python = ">=3.10"
+dependencies = [
+    "claude-agent-sdk==0.2.205",  # pinned so results can be reproduced
+    "pydantic>=2.7,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+fit-checker = "fit_checker.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fit_checker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

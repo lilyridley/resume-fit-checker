@@ -1,0 +1,8 @@
+Data Analyst, Example Freight Co. (made-up posting)
+
+Requirements
+- Experience with Python
+- SQL queries
+- At least 5 years of Python experience
+- Communicating results to non-technical audiences
+- Experience with Tableau
