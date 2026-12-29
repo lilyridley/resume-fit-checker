@@ -40,9 +40,6 @@ def match_requirements(expected: list[Requirement], report: FitReport) -> list[P
     return [(item, answers.get(index)) for index, item in enumerate(expected)]
 
 
-# ---- Worked example: read this before writing yours ----
-
-
 def irrelevant_quotes(pairs: list[Pair], resume: str) -> tuple[int, int]:
     """Count real quotes that are not in the answer key's evidence.
 
