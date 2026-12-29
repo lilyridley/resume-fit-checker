@@ -66,7 +66,7 @@ def irrelevant_quotes(pairs: list[Pair], resume: str) -> tuple[int, int]:
     return irrelevant, total
 
 
-# ---- Your four functions ----
+# ---- The four main scores ----
 
 
 def quote_is_real(quote: str, resume: str) -> bool:
@@ -75,12 +75,9 @@ def quote_is_real(quote: str, resume: str) -> bool:
     Use normalize() on both. An empty or blank quote is not real.
     """
     quote = normalize(quote)
-    if quote == empty:
+    if quote == "":
         return False
-    if quote is in resume:
-        return True
-    else:
-        return False
+    return quote in normalize(resume)
 
 
 def requirement_accuracy(pairs: list[Pair]) -> tuple[int, int]:
@@ -89,7 +86,11 @@ def requirement_accuracy(pairs: list[Pair]) -> tuple[int, int]:
     Correct means the checker found it and gave the same status.
     A skipped requirement (None) is wrong, but still counts in the total.
     """
-    raise NotImplementedError
+    correct = 0
+    for expected, actual in pairs:
+        if actual is not None and actual.status == expected.status:
+            correct += 1
+    return correct, len(pairs)
 
 
 def invented_quotes(report: FitReport, resume: str) -> tuple[int, int]:
@@ -97,7 +98,14 @@ def invented_quotes(report: FitReport, resume: str) -> tuple[int, int]:
 
     Check every quote in the report, even for requirements not in the key.
     """
-    raise NotImplementedError
+    invented = 0
+    total = 0
+    for item in report.requirements:
+        for quote in item.evidence:
+            total += 1
+            if not quote_is_real(quote, resume):
+                invented += 1
+    return invented, total
 
 
 def false_support(pairs: list[Pair]) -> tuple[int, int]:
@@ -105,4 +113,12 @@ def false_support(pairs: list[Pair]) -> tuple[int, int]:
 
     A skipped requirement is not false support, but still counts in the total.
     """
-    raise NotImplementedError
+    wrong = 0
+    total = 0
+    for expected, actual in pairs:
+        if expected.status != "not_shown":
+            continue
+        total += 1
+        if actual is not None and actual.status == "supported":
+            wrong += 1
+    return wrong, total
