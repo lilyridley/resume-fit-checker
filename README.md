@@ -38,7 +38,7 @@ estimate.
 ## What went wrong
 
 **Prompt v1 did not always split combined requirements.** All 4 held-out
-mistakes came from case 10. One bullet asks for "Strong Python skills and
+mistakes came from one of the 3 runs of case 10. One bullet asks for "Strong Python skills and
 experience with Spark". The answer key treats that as two requirements. When v1
 kept the bullet whole, it lost credit for both parts. That is partly a
 difference in convention: "not shown" is a fair answer for the whole bullet,

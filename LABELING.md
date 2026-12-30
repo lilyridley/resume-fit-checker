@@ -23,3 +23,6 @@ Written before seeing any Claude output. The same rules apply to every case.
    Add across jobs. Only count jobs that show that skill, and don't count overlapping months twice.
 5. When one bullet asks for two things, is it one requirement or two?
    Two requirements - only when both are needed. "A or B" is one requirement, and either one meets it.
+6. Can I assume a level that isn't stated?
+   No. Use the ordinary meaning of what's written, but don't assume a level, amount or duration. Vague words like "strong" or "clear" don't change the answer if the resume gives a real example.
+   (Decided while labeling, before any Claude output. Added to this file after the results.)
